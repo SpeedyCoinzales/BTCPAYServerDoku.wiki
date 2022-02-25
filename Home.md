@@ -1,1 +1,1 @@
-Welcome to the BTCPAYServerDoku wiki!
+Welcome to the BTCPAYServerDoku wiki in German!
