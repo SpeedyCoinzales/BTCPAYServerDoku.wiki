@@ -1,3 +1,7 @@
+<!-- wp:image {"align":"center","id":113,"width":40,"height":72,"sizeSlug":"full","linkDestination":"none"} -->
+<div class="wp-block-image"><figure class="aligncenter size-full is-resized"><img src="https://3bbitcoinberatung.com/wp-content/uploads/2022/02/btcpay-logo-e1644746759554.png" alt="" class="wp-image-113" width="40" height="72"/><figcaption><strong>BTCPAY Server</strong><br>v1.4.5.0</figcaption></figure></div>
+<!-- /wp:image -->
+
 <!-- wp:paragraph {"align":"center"} -->
 <p class="has-text-align-center">Dokumentation <em>von 3B – Bitcoin Beratung</em></p>
 <!-- /wp:paragraph -->
